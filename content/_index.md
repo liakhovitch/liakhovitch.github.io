@@ -13,7 +13,24 @@ aeliakhovitch@gmail.com, 971-295-0315
 
 <br/>
 
-## CRÖNCH: Not-Entirely-Sane Digital Delay Pedal
+## Rust on CP/M (WIP, 2026)
+I'm currently working on writing a Rust runtime and system library for the CP/M operating system. The end goal is to write games and software for my 1984 Kaypro II microcomputer.
+
+The Z80 CPU inside the Kaypro is more resource-constrained than even the cheapest modern microcontrollers, so writing a performant interface has been a challenge. I wrote a basic syscall wrapper in Z80 assembly, and am now layering on safer and simpler layers of abstraction. Through heavy (ab)use of Rust's type system, my library teaches the compiler to enforce correct usage and ordering of functions without adding any checks at runtime.
+
+Source available on request.
+
+<img src='public/images/crow1.jpg'><br/><br/>
+
+## Crow Friend (2024)
+A light-up decoration I made as a gift for a friend. It's made entirely of PCBs! All the electronics are on the bottom layer, while the top layer exposes bare FR4 material to act as a light diffuser. I found surprisingly inexpensive SPI-driven adressable LEDs, and picked the RP2040 MCU to drive them. Some buttons on the back allow adjusment of the color gradient and brightness.
+
+PCBs designed in KiCAD; firmware written in Rust.
+
+<img src='public/images/crow1.jpg'><br/><br/>
+<img src='public/images/crow2.jpg'><br/><br/>
+
+## CRÖNCH: Digital Delay Audio Effect (WIP)
 
 Crönch is a hardware audio effects processor, inspired by the Sonic Charge Permut8 software plugin. The device is based on an RP2040 MCU and performs 192KHz audio processing in real time, while driving 76 LEDs and 48 switches with a second processor core. I assembled it by hand and soldered SMD components with a homemade oven. This project is currently on pause, but it still represents my best work to-date - especially the [schematic](https://github.com/liakhovitch/cronch/blob/main/pcb/effectpedal/fabrication/schematic.pdf). More info available on [Github](https://github.com/liakhovitch/cronch).
 
@@ -51,7 +68,7 @@ I stumbled upon an issue where the Google Home mobile app would crash while sett
 
 ## HOOT: Owl-Shaped Emergency Radio
 
-In early 2022, I made my friend a pair of owl-shaped LoRa radios as a housewarming present. Tapping one owl would make the other hoot, allowing for simple communication around the house ("Hoot, dinner is ready!"). In an emergency situation, the watertight electronics enclosures could be taken out of their owl shells and used to transmit morse code, or paired with a smartphone (via adhoc WiFi) to transmit text. HOOT is based on an ESP32 MCU with firmware in C, and implements LoRa communication, ad-hoc WiFi, a web server, speech synthesis, audio sample playback, and an integrated battery. This was all rapidly constructed over the course of one month. The hastily-written firmware is unfit for publication, but there is a [manual](public/hoot_manual.pdf).
+In early 2022, I made my friend a pair of owl-shaped LoRa radios as a housewarming present. Tapping one owl would make the other hoot, allowing for simple communication around the house ("Hoot, dinner is ready!"). In an emergency situation, the watertight electronics enclosures could be taken out of their owl shells and used to transmit morse code, or paired with a smartphone to transmit text. [HOOT](public/hoot_manual.pdf) is based on an ESP32 MCU with firmware in C, and implements LoRa communication, ad-hoc WiFi, a web server, speech synthesis, audio sample playback, and an integrated battery. This was all rapidly constructed over the course of one month.
 
 <img src='public/images/hoot.jpg'><br/><br/>
 
