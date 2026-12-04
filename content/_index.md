@@ -14,16 +14,16 @@ aeliakhovitch@gmail.com, 971-295-0315
 <br/>
 
 ## Rust on CP/M (WIP, 2026)
-I'm currently working on writing a Rust runtime and system library for the CP/M operating system. The end goal is to write games and software for my 1984 Kaypro II microcomputer.
+I'm currently writing a Rust runtime and system library for the CP/M OS. The end goal is to write games and software for my 1984 Kaypro II microcomputer.
 
-The Z80 CPU inside the Kaypro is more resource-constrained than even the cheapest modern microcontrollers, so writing a performant interface has been a challenge. I wrote a basic syscall wrapper in Z80 assembly, and am now layering on safer and simpler layers of abstraction. Through heavy (ab)use of Rust's type system, my library teaches the compiler to enforce correct usage and ordering of functions without adding any checks at runtime.
+The Z80 CPU inside the Kaypro is more resource-constrained than even the cheapest modern microcontrollers, so writing a performant interface has been a challenge! I wrote a basic syscall wrapper in Z80 assembly, and am now adding safer and simpler layers of abstraction. Through heavy (ab)use of Rust's type system, my library teaches the compiler to enforce correct usage and ordering of its functions without adding any checks at runtime.
 
 Source available on request.
 
 <img src='public/images/kaypro.jpg'><br/><br/>
 
 ## Crow Friend (2024)
-A light-up decoration I made as a gift for a friend. It's made entirely of PCBs! All the electronics are on the bottom layer, while the top layer exposes bare FR4 material to act as a light diffuser. I found surprisingly inexpensive SPI-driven adressable LEDs, and picked the RP2040 MCU to drive them. Some buttons on the back allow adjusment of the color gradient and brightness.
+A light-up decoration I made as a gift for a friend. It's made entirely of PCBs! All the electronics are on the bottom layer, while the top layer exposes bare FR4 material to act as a light diffuser. I found some surprisingly inexpensive SPI-driven adressable LEDs, and picked the RP2040 MCU to drive them. Buttons on the back allow adjusment of the color gradient and brightness.
 
 PCBs designed in KiCAD; firmware written in Rust.
 
