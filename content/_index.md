@@ -20,7 +20,7 @@ The Z80 CPU inside the Kaypro is more resource-constrained than even the cheapes
 
 Source available on request.
 
-<img src='public/images/crow1.jpg'><br/><br/>
+<img src='public/images/kaypro.jpg'><br/><br/>
 
 ## Crow Friend (2024)
 A light-up decoration I made as a gift for a friend. It's made entirely of PCBs! All the electronics are on the bottom layer, while the top layer exposes bare FR4 material to act as a light diffuser. I found surprisingly inexpensive SPI-driven adressable LEDs, and picked the RP2040 MCU to drive them. Some buttons on the back allow adjusment of the color gradient and brightness.
